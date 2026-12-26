@@ -3,6 +3,21 @@ Isolated pair14 Milky Way analogue | Radial profiles
 Zeng et al. (2026), https://arxiv.org/abs/2604.08647 (Sec. III, Table 2)
 param.txt-sidm-big is the s1 dark-matter-only (DMO) example.
 
+License and citation
+--------------------
+The simulation data in this repository are released under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+If you use these data in your research, please cite:
+
+Zeng et al. (2026), Bypassed core formation in Milky Way-mass
+self-interacting dark matter halos: Implications for the local group
+past-pericenter scenario, Physical Review D 114, 083056.
+arXiv:2604.08647
+https://doi.org/10.1103/4fjp-82qg
+
+
 Runs and times
 --------------
 <model>/<run>/AHFout/<n>-isoprofile    (snapshots n = 0-56)
