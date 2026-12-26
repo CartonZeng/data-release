@@ -5,7 +5,7 @@ param.txt-sidm-big is the s1 dark-matter-only (DMO) example.
 
 License and citation
 --------------------
-The simulation data in this repository are released under the
+The simulation data in this directory are released under the
 Creative Commons Attribution 4.0 International License (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
